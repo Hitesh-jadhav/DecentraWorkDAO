@@ -1,0 +1,70 @@
+:root {
+  /* Shared typography, palette, and theme variables for the React interface. */
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #24202c;
+  background: #fbfafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --text: #5f5a68;
+  --text-h: #24202c;
+  --text-muted: #85808d;
+  --bg: #fbfafc;
+  --surface: #fff;
+  --surface-soft: #f7f5f9;
+  --border: #ebe8ef;
+  --accent: #7450c8;
+  --accent-hover: #6340b4;
+  --accent-bg: #f1edfa;
+  --accent-border: #d3c6f1;
+  --success-text: #24744f;
+  --error-text: #b53d4c;
+  --shadow: 0 12px 30px rgba(37, 25, 55, 0.08);
+
+  color-scheme: light;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -300px, rgba(116, 80, 200, 0.055), transparent 650px),
+    var(--bg);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  outline-offset: 2px;
+}
+
+::selection {
+  color: #fff;
+  background: var(--accent);
+}
